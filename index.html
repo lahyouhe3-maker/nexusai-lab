@@ -3,128 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nexus AI Lab</title>
-<meta name="description" content="Nexus AI Lab builds AI Sales Agents that answer every new lead in about 10 seconds, qualify it and book the call in your calendar, 24/7. n8n and AI automation for sales teams.">
-<meta property="og:title" content="Nexus AI Lab: AI Sales Agents that answer every lead in 10 seconds">
-<meta property="og:description" content="Custom AI Sales Agents and automations for companies that receive a high volume of leads.">
+<title>Nexus AI Lab | AI Sales Agents that answer every lead in 10 seconds</title>
+<meta name="description" content="Nexus AI Lab builds AI Sales Agents that reply to every new lead in about 10 seconds, qualify it and book the call in your calendar, 24/7. n8n and AI automation for sales teams.">
+<link rel="canonical" href="https://nexusai-lab.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nexus AI Lab">
+<meta property="og:title" content="Nexus AI Lab | AI Sales Agents that answer every lead in 10 seconds">
+<meta property="og:description" content="Nexus AI Lab builds AI Sales Agents that reply to every new lead in about 10 seconds, qualify it and book the call in your calendar, 24/7. n8n and AI automation for sales teams.">
+<meta property="og:url" content="https://nexusai-lab.com/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1240e0">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE: calm, precise B2B engineering firm; confident, no hype
-   IDEA: an engineering datasheet for a sales machine, timed to the second
-   PICTURE: a live lead timeline, 00:00 to 00:12, from new lead to booked call
-   COLOUR and TYPE: cobalt strip, white, black, pale cobalt zones; Space Grotesk + Inter
-   LAYOUT: cobalt hero band, exact panels on one grid, full-width bands to the footer */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#eef1ff);--mute:light-dark(#4a5068,#a3abc9);
---zone:light-dark(#eef2ff,#121831);--line:light-dark(#d6ddf5,#252e52);--cobalt:#1240e0;--cobalt2:light-dark(#0d32b8,#3d66ff);
---card:light-dark(#ffffff,#0f1428);--ok:#14a05a}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
-h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:20px;line-height:1.25}
-p{margin:0}a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
-.zone{background:var(--zone)}
-.lead{font-size:17px;color:var(--mute);max-width:62ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 16px Inter,sans-serif}
-.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
-.btn.w{background:#fff;color:var(--cobalt)}.btn.o{border-color:rgba(255,255,255,.55);color:#fff}
-.btn.c{background:var(--cobalt);color:#fff}.btn.c:hover{background:#0d32b8}
-/* nav */
-nav{position:sticky;top:0;z-index:10;background:var(--cobalt);color:#fff;border-bottom:1px solid rgba(255,255,255,.15)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;font:600 19px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
-.links{display:flex;gap:22px;flex-wrap:wrap}.links a{text-decoration:none;opacity:.9;font-weight:500}.links a:hover{opacity:1;text-decoration:underline}
-nav .btn{min-height:44px;padding:0 16px}
-/* hero */
-.hero{background:var(--cobalt);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
-.hero p.lead{color:rgba(255,255,255,.86);margin:20px 0 28px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.22)}
-.facts b{display:block;font:600 26px "Space Grotesk",sans-serif}.facts span{font-size:14px;opacity:.85}
-/* timeline picture */
-.sheet{background:var(--card);color:var(--ink);border-radius:16px;box-shadow:0 30px 60px -20px rgba(0,0,40,.55),0 0 0 1px rgba(255,255,255,.1);overflow:hidden}
-.sheet header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:var(--zone);font-size:14px;color:var(--mute);border-bottom:1px solid var(--line)}
-.live{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--ok)}
-.live i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(20,160,90,.18)}
-.steps{list-style:none;margin:0;padding:8px 18px 18px}
-.steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px dashed var(--line);transition:opacity .5s,transform .5s}
-.steps li:last-child{border-bottom:0}
-.steps li.off{opacity:.18;transform:translateY(6px)}
-.t{font:600 20px "Space Grotesk",sans-serif;color:var(--cobalt2);white-space:nowrap}
-.steps h3{font-size:16px;margin-bottom:3px}.steps p{font-size:14px;color:var(--mute)}
-.chip{display:inline-block;margin:6px 6px 0 0;padding:2px 9px;border-radius:99px;background:var(--zone);font-size:13px;color:var(--ink);border:1px solid var(--line)}
-.booked{background:var(--ok);color:#fff;border-color:transparent}
-.note{font-size:13px;color:var(--mute);padding:0 18px 14px}
-/* grids */
-.head{display:grid;gap:14px;margin-bottom:36px;max-width:760px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
-.panel p{color:var(--mute);margin-top:8px}
-.num{font:600 15px "Space Grotesk",sans-serif;color:var(--cobalt2);margin-bottom:14px;display:flex;align-items:center;gap:10px}
-.num svg{width:28px;height:28px}
-.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.vs .panel ul{margin:14px 0 0;padding-left:20px;color:var(--mute)}.vs .panel li{margin:6px 0}
-.vs .good{border:2px solid var(--cobalt)}
-/* pricing */
-.prices{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
-.price{display:flex;flex-direction:column;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
-.price.hi{border:2px solid var(--cobalt);box-shadow:0 20px 40px -24px rgba(18,64,224,.55)}
-.tag{align-self:flex-start;background:var(--cobalt);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px}
-.amt{font:600 clamp(32px,3.6vw,42px) "Space Grotesk",sans-serif;white-space:nowrap}.amt small{font:500 15px Inter,sans-serif;color:var(--mute)}
-.price ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;flex:1}
-.price li{padding-left:26px;position:relative;font-size:15px}
-.price li::before{content:"";position:absolute;left:0;top:6px;width:14px;height:8px;border-left:2.5px solid var(--cobalt2);border-bottom:2.5px solid var(--cobalt2);transform:rotate(-45deg)}
-.meta{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
-.ent{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-/* stack */
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.tools span{padding:8px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-weight:500;font-size:15px}
-/* faq */
-details{border-bottom:1px solid var(--line);padding:4px 0}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font:600 18px "Space Grotesk",sans-serif;min-height:44px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:24px;line-height:1;color:var(--cobalt2)}details[open] summary::after{content:"–"}
-details p{color:var(--mute);padding:0 0 18px;max-width:75ch}
-/* contact */
-.contact{background:var(--cobalt);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
-.contact .lead{color:rgba(255,255,255,.86);margin-top:16px}
-.direct{margin-top:28px;display:grid;gap:10px;font-size:16px}
-.direct a{font-weight:600}
-form{background:var(--card);color:var(--ink);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
-.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
-input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
-textarea{min-height:110px;resize:vertical}
-#ok{display:none;padding:14px;border-radius:10px;background:var(--zone);font-size:15px}
-footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:900px){.hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.prices{grid-template-columns:minmax(0,1fr)}.links{display:none}}
-@media(max-width:600px){.vs,.row{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:52px minmax(0,1fr)}.t{font-size:17px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.steps li{transition:none}}
-</style>
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Nexus AI Lab","url":"https://nexusai-lab.com/","logo":"https://nexusai-lab.com/favicon.svg","email":"contact@nexusai-lab.com","description":"AI Sales Agents and n8n automation that answer every new lead in about 10 seconds, qualify it and book the call.","founder":{"@type":"Person","name":"Tajjiou Housni"},"address":{"@type":"PostalAddress","addressLocality":"Oujda","addressCountry":"MA"},"areaServed":"Worldwide","availableLanguage":["English","French","Arabic","Dutch","German"],"sameAs":["https://www.linkedin.com/in/tajjiou-housni-487638452/"]}</script>
 </head>
 <body>
-<nav><div class="wrap">
-  <a class="logo" href="#top" aria-label="Nexus AI Lab home">
-    <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#fff"/><path d="M9 23V9l14 14V9" fill="none" stroke="#1240e0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#ffb020"/></svg>
-    Nexus AI Lab</a>
-  <div class="links"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
-  <a class="btn w" href="#contact">Book a free audit</a>
-</div></nav>
-
-<header class="hero band" id="top"><div class="wrap">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/" aria-label="Nexus AI Lab home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#fff"/><path d="M9 23V9l14 14V9" fill="none" stroke="#1240e0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#ffb020"/></svg>Nexus AI Lab</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="links" id="nav" aria-label="Main"><a href="/services.html">Services</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav>
+  <a class="btn w" href="/contact.html">Book a free audit</a>
+</div></header>
+<main id="main">
+<section class="hero band"><div class="wrap split">
   <div>
+    <p class="eyebrow">AI Sales Agents · n8n automation</p>
     <h1>Every lead answered in 10 seconds. Day and night.</h1>
-    <p class="lead">We build AI Sales Agents that reply to every new lead from your website, WhatsApp or Facebook, qualify it, and book the call straight into your sales team's calendar. Built on n8n, connected to your CRM, owned by you.</p>
-    <div class="cta"><a class="btn w" href="#contact">Get a free 15-minute audit</a><a class="btn o" href="#pricing">See packages</a></div>
+    <p class="lead">We build AI Sales Agents that reply to every new lead from your website, WhatsApp or Facebook, qualify it, and book the call straight into your sales team's calendar. Connected to your CRM, owned by you.</p>
+    <div class="cta"><a class="btn w" href="/contact.html">Get a free 15-minute audit</a><a class="btn o" href="/services.html">Explore services</a></div>
     <div class="facts">
       <div><b>~10 s</b><span>first reply to a new lead</span></div>
       <div><b>24/7</b><span>nights, weekends, holidays</span></div>
@@ -141,111 +51,80 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </ol>
     <p class="note">Sample flow for a real estate agency.</p>
   </div>
-</div></header>
+</div></section>
 
-<section class="band" id="problem"><div class="wrap">
-  <div class="head"><h2>Your leads don't wait. Your competitors reply first.</h2><p class="lead">A lead who fills in a form at 9 pm usually contacts two or three other companies the same evening. The first one to answer gets the conversation.</p></div>
-  <div class="vs">
-    <div class="panel"><h3>Without an AI Sales Agent</h3><ul><li>Leads wait hours, or until Monday</li><li>Sales reps copy and paste the same replies</li><li>Unqualified leads take up calendar slots</li><li>Leads get lost between inbox, WhatsApp and CRM</li></ul></div>
-    <div class="panel good"><h3>With Nexus AI Lab</h3><ul><li>Every lead answered in about 10 seconds</li><li>Personal replies in your brand's voice</li><li>Only qualified leads reach your team</li><li>Every lead tracked in your CRM, automatically</li></ul></div>
+<section class="band"><div class="wrap">
+  <div class="head reveal"><p class="eyebrow">The problem</p><h2>Your leads don't wait. Your competitors reply first.</h2><p class="lead">A lead who fills in a form at 9 pm usually contacts two or three other companies the same evening. The first one to answer gets the conversation.</p></div>
+  <div class="grid two">
+    <div class="panel reveal"><h3>Without an AI Sales Agent</h3><ul><li>Leads wait hours, or until Monday</li><li>Sales reps copy and paste the same replies</li><li>Unqualified leads take up calendar slots</li><li>Leads get lost between inbox, WhatsApp and CRM</li></ul></div>
+    <div class="panel good reveal"><h3>With Nexus AI Lab</h3><ul><li>Every lead answered in about 10 seconds</li><li>Personal replies in your brand's voice</li><li>Only qualified leads reach your team</li><li>Every lead tracked in your CRM, automatically</li></ul></div>
   </div>
 </div></section>
 
-<section class="band zone" id="how"><div class="wrap">
-  <div class="head"><h2>How it works</h2><p class="lead">One system, connected to the tools your team already uses.</p></div>
-  <div class="grid" id="how-grid"></div>
-</div></section>
-
-<section class="band" id="pricing"><div class="wrap">
-  <div class="head"><h2>Packages</h2><p class="lead">Fixed scope, fixed price, delivered and tested on your real lead sources. Prices in USD, excluding your own software subscriptions.</p></div>
-  <div class="prices" id="prices"></div>
-  <div class="panel ent"><div><h3>Enterprise and multi-branch</h3><p>Several teams, countries or brands, custom integrations, security review and SLA. Quoted after a discovery call.</p></div><a class="btn c" href="#contact">Request a quote</a></div>
-</div></section>
-
-<section class="band zone" id="process"><div class="wrap">
-  <div class="head"><h2>From first call to live agent</h2><p class="lead">A clear process, so your team knows what happens at every step.</p></div>
-  <div class="grid" id="process-grid"></div>
-  <h3 style="margin-top:44px">Works with</h3>
-  <div class="tools" id="tools"></div>
-</div></section>
-
-<section class="band" id="faq"><div class="wrap" style="max-width:900px">
-  <div class="head"><h2>Questions</h2></div>
-  <div id="faq-list"></div>
-</div></section>
-
-<section class="band contact" id="contact"><div class="wrap">
-  <div>
-    <h2>Get a free 15-minute audit</h2>
-    <p class="lead">Tell us how your leads reach you today. We'll show you where they are lost and what an AI Sales Agent would change, with no obligation.</p>
-    <div class="direct">
-      <span>Email: <a href="mailto:contact@nexusai-lab.com">contact@nexusai-lab.com</a></span>
-      <span>LinkedIn: <a href="https://www.linkedin.com/in/tajjiou-housni-487638452/">Tajjiou Housni, Founder</a></span>
-      <span>Based in Morocco, working for companies in Europe, the Gulf and Africa in English, French, Arabic, Dutch and German.</span>
-    </div>
+<section class="band zone"><div class="wrap">
+  <div class="head reveal"><p class="eyebrow">Services</p><h2>What we build for you</h2><p class="lead">Done-for-you AI systems, built on proven tools and tested on your real lead sources before launch.</p></div>
+  <div class="grid">
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>AI Sales Agent</h3><p>Instant, personal replies to every new lead, qualification on your criteria and automatic booking.</p><a class="more" href="/services.html#sales-agent">Learn more →</a></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg></div><h3>WhatsApp &amp; Website Assistant</h3><p>A 24/7 assistant that answers questions, captures contact details and hands hot leads to your team.</p><a class="more" href="/services.html#assistant">Learn more →</a></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h6v5H4zM14 14h6v5h-6zM7 10v6h7"/></svg></div><h3>CRM &amp; Workflow Automation</h3><p>n8n workflows that connect your forms, CRM, calendar and messaging so nothing is copied by hand.</p><a class="more" href="/services.html#automation">Learn more →</a></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8l-5 4 5 4M15 8l5 4-5 4"/></svg></div><h3>Custom AI Projects</h3><p>Document processing, internal assistants, reporting and other AI automations scoped to your business.</p><a class="more" href="/services.html#custom">Learn more →</a></div>
   </div>
-  <form id="f" novalidate>
-    <div class="row"><label>Name<input id="n" name="name" autocomplete="name" required></label><label>Company<input id="c" name="company" autocomplete="organization" required></label></div>
-    <div class="row"><label>Work email<input id="e" name="email" type="email" autocomplete="email" required></label>
-      <label>Leads per month<select id="v" name="volume"><option>Under 100</option><option>100 to 500</option><option>500 to 2,000</option><option>Over 2,000</option></select></label></div>
-    <label>Where do your leads come from?<textarea id="m" name="message" placeholder="Website form, WhatsApp, Facebook ads, phone… and how fast you reply today."></textarea></label>
-    <button class="btn c" type="submit">Request my free audit</button>
-    <div id="ok" role="status"></div>
-  </form>
 </div></section>
 
-<footer><div class="wrap"><span>© <span id="y"></span> Nexus AI Lab. AI Sales Agents and automation.</span><span><a href="mailto:contact@nexusai-lab.com">contact@nexusai-lab.com</a></span></div></footer>
+<section class="band"><div class="wrap">
+  <div class="head reveal"><p class="eyebrow">How it works</p><h2>One system, connected to the tools your team already uses</h2></div>
+  <div class="grid">
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 18a7 7 0 100-14 7 7 0 000 14zM21 21l-5-5"/></svg></div><p class="num">Step 1</p><h3>Capture</h3><p>Leads from your website, WhatsApp, Facebook and Instagram ads arrive in one flow, the moment they are sent.</p></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div><p class="num">Step 2</p><h3>Qualify</h3><p>The AI reads each message, extracts need, budget and timing, and scores the lead using your own criteria.</p></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg></div><p class="num">Step 3</p><h3>Reply</h3><p>A personal answer goes out in about 10 seconds, in your tone and in the lead's language.</p></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M9 3v4M15 3v4"/></svg></div><p class="num">Step 4</p><h3>Book and track</h3><p>Qualified leads book a call in your calendar. Everything is saved to your CRM and your team is alerted.</p></div>
+  </div>
+</div></section>
 
-<script>
-{
-const EMAIL='contact@nexusai-lab.com';
-const icon=p=>`<svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#1240e0"/><path d="${p}" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const how=[
- ['M7 9h14v10H7zM7 9l7 5 7-5','Capture','Leads from your website, WhatsApp, Facebook and Instagram ads arrive in one flow, the moment they are sent.'],
- ['M8 14l4 4 8-9','Qualify','The AI reads each message, extracts need, budget and timing, and scores the lead using your own criteria.'],
- ['M6 20l5-12 5 12M8 16h6M18 8v12','Reply','A personal answer goes out in about 10 seconds, in your tone and in the lead\'s language: English, French, Arabic, Dutch or German.'],
- ['M7 8h14v13H7zM7 12h14M11 6v4M17 6v4','Book and track','Qualified leads book a call in your calendar. Everything is saved to your CRM and your team is alerted.']];
-document.getElementById('how-grid').innerHTML=how.map((h,i)=>`<div class="panel"><div class="num">${icon(h[0])}Step ${i+1}</div><h3>${h[1]}</h3><p>${h[2]}</p></div>`).join('');
+<section class="band zone"><div class="wrap">
+  <div class="head reveal"><p class="eyebrow">Packages</p><h2>Fixed scope. Fixed price.</h2><p class="lead">Three clear packages, delivered and tested on your real lead sources. Prices in USD.</p></div>
+  <div class="prices">
+    <div class="price reveal"><h3>Instant Reply Agent</h3><div class="amt"><small>from </small>$1,500</div><ul class="ticks"><li>AI reply to every new lead in seconds</li><li>1 lead source connected</li><li>30 days of support</li></ul><div class="del">Delivery: 5 business days</div><a class="btn g" href="/pricing.html">See details</a></div>
+    <div class="price hi reveal"><span class="tag">Most chosen</span><h3>Qualify &amp; Book Agent</h3><div class="amt"><small>from </small>$3,500</div><ul class="ticks"><li>Qualification and lead scoring</li><li>Automatic booking and CRM sync</li><li>60 days of support</li></ul><div class="del">Delivery: 10 business days</div><a class="btn c" href="/pricing.html">See details</a></div>
+    <div class="price reveal"><h3>Full AI Sales System</h3><div class="amt"><small>from </small>$7,500</div><ul class="ticks"><li>Website, WhatsApp and Facebook in one system</li><li>Automatic follow-ups and reports</li><li>90 days of support</li></ul><div class="del">Delivery: 3 to 4 weeks</div><a class="btn g" href="/pricing.html">See details</a></div>
+  </div>
+</div></section>
 
-const prices=[
- {n:'Instant Reply Agent',a:'$1,500',d:'5 business days',f:['AI reply to every new lead by email in seconds','Written in your brand\'s tone, with your booking link','1 lead source connected','Team notification for every lead','Handover call and video guide','30 days of support']},
- {n:'Qualify & Book Agent',a:'$3,500',d:'10 business days',hi:1,f:['Everything in Instant Reply','Lead qualification and scoring on your criteria','Automatic booking in Calendly or Google Calendar','CRM integration (HubSpot, Pipedrive, Sheets…)','Up to 2 lead sources','60 days of support']},
- {n:'Full AI Sales System',a:'$7,500',d:'3 to 4 weeks',f:['Everything in Qualify & Book','Website, WhatsApp and Facebook in one system','Automatic follow-ups for leads who don\'t reply','Slack or Telegram alerts for hot leads','Weekly performance report','90 days of support, maintenance plan available']}];
-document.getElementById('prices').innerHTML=prices.map(p=>`<div class="price${p.hi?' hi':''}">${p.hi?'<span class="tag">Most chosen</span>':''}<h3>${p.n}</h3><div class="amt"><small>from </small>${p.a}</div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><div class="meta">Delivery: ${p.d}</div><a class="btn c" href="#contact">Start with this package</a></div>`).join('');
+<section class="band"><div class="wrap">
+  <div class="head reveal"><p class="eyebrow">Why Nexus AI Lab</p><h2>Built like engineering, priced like a product</h2></div>
+  <div class="grid">
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16a4 4 0 110-8 4 4 0 010 8zM12 12h9M18 12v3M21 12v2"/></svg></div><h3>You own everything</h3><p>Workflows run on your own n8n and AI accounts. You receive the full setup and documentation.</p></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Your data stays yours</h3><p>Customer data stays in your tools. We only use the access needed to build and maintain the system.</p></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></div><h3>Five languages</h3><p>Your agent answers in English, French, Arabic, Dutch or German, in the language the lead writes in.</p></div>
+    <div class="panel reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-8M21 20H3"/></svg></div><h3>Tested before launch</h3><p>Every scenario is tested on your real data, and you approve the tone before anything goes live.</p></div>
+  </div>
+  <h3 style="margin:48px 0 16px">Works with</h3>
+  <div class="tools reveal"><span>n8n</span><span>OpenAI</span><span>Claude</span><span>WhatsApp Business</span><span>Facebook Lead Ads</span><span>Gmail / Outlook</span><span>Calendly</span><span>Google Calendar</span><span>HubSpot</span><span>Pipedrive</span><span>Google Sheets</span><span>Slack</span><span>Telegram</span></div>
+</div></section>
 
-const proc=[
- ['M14 7v7l4 3M14 4a10 10 0 100 20 10 10 0 000-20','Free audit','15 minutes to map your lead sources and where leads are lost today.'],
- ['M8 6h12v16H8zM11 11h6M11 15h6','Proposal','A written scope, fixed price and timeline within 48 hours.'],
- ['M9 10l-4 4 4 4M19 10l4 4-4 4M16 7l-4 14','Build and test','We build on your real data and test every scenario before going live.'],
- ['M6 15l5 5 11-12','Launch and support','Go live, train your team, then monitor and improve during the support period.']];
-document.getElementById('process-grid').innerHTML=proc.map(h=>`<div class="panel"><div class="num">${icon(h[0])}</div><h3>${h[1]}</h3><p>${h[2]}</p></div>`).join('');
-document.getElementById('tools').innerHTML=['n8n','OpenAI','Claude','WhatsApp Business','Facebook Lead Ads','Gmail / Outlook','Calendly','Google Calendar','HubSpot','Pipedrive','Google Sheets','Slack','Telegram'].map(t=>`<span>${t}</span>`).join('');
-
-const faq=[
- ['Will the AI sound like a robot?','No. We write the agent\'s instructions from your best sales replies, so answers sound like your team. You approve the tone before launch.'],
- ['What happens with difficult or unusual requests?','The agent hands the conversation to a human and alerts your team immediately. You decide which cases always go to a person.'],
- ['Who owns the system?','You do. The workflows run on your own n8n and AI accounts, and you receive the full setup and documentation.'],
- ['Is our customer data safe?','Data stays in your own accounts and tools. We use only the access needed to build and maintain the system, and can sign an NDA.'],
- ['Are there ongoing costs?','Only your own software subscriptions (for example n8n and the AI model), usually small compared to one lost client. An optional maintenance plan is available.'],
- ['Which languages are supported?','English, French, Arabic, Dutch and German out of the box. The agent answers in the language the lead writes in.']];
-document.getElementById('faq-list').innerHTML=faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
-
-document.getElementById('y').textContent=new Date().getFullYear();
-
-const f=document.getElementById('f'),ok=document.getElementById('ok');
-f.addEventListener('submit',ev=>{ev.preventDefault();
- const g=id=>document.getElementById(id).value.trim();
- if(!g('n')||!g('c')||!/^\S+@\S+\.\S+$/.test(g('e'))){ok.style.display='block';ok.textContent='Please fill in your name, company and a valid work email.';return}
- const body=`Name: ${g('n')}\nCompany: ${g('c')}\nEmail: ${g('e')}\nLeads per month: ${g('v')}\n\n${g('m')}`;
- const href=`mailto:${EMAIL}?subject=${encodeURIComponent('Free audit request: '+g('c'))}&body=${encodeURIComponent(body)}`;
- ok.style.display='block';ok.textContent=`Your email app should open with your request ready to send. If it doesn't, write to ${EMAIL}.`;
- location.href=href;});
-
-const steps=[...document.querySelectorAll('#steps li')];
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
- let i=0;const run=()=>{steps.forEach((s,k)=>s.classList.toggle('off',k>i));i=(i+1)%(steps.length+2)};
- run();setInterval(run,1400);}
-}
-</script>
+<section class="band zone"><div class="wrap" style="max-width:900px">
+  <div class="head"><p class="eyebrow">FAQ</p><h2>Questions</h2></div>
+  <details><summary>Will the AI sound like a robot?</summary><p>No. We write the agent's instructions from your best sales replies, so answers sound like your team. You approve the tone before launch.</p></details>
+  <details><summary>What happens with difficult or unusual requests?</summary><p>The agent hands the conversation to a human and alerts your team immediately. You decide which cases always go to a person.</p></details>
+  <details><summary>Who owns the system?</summary><p>You do. The workflows run on your own n8n and AI accounts, and you receive the full setup and documentation.</p></details>
+  <details><summary>Are there ongoing costs?</summary><p>Only your own software subscriptions, for example n8n and the AI model, usually small compared to one lost client. An optional maintenance plan is available.</p></details>
+  <p style="margin-top:24px"><a class="more" href="/pricing.html#faq">More questions on the pricing page →</a></p>
+</div></section>
+<section class="band cband"><div class="wrap">
+  <h2>Stop losing leads to slow replies.</h2>
+  <p class="lead">Book a free 15-minute audit. We map how your leads reach you today and show you exactly what an AI Sales Agent would change.</p>
+  <div class="cta"><a class="btn w" href="/contact.html">Book my free audit</a><a class="btn o" href="/pricing.html">See pricing</a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="/" aria-label="Nexus AI Lab home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#fff"/><path d="M9 23V9l14 14V9" fill="none" stroke="#1240e0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#ffb020"/></svg>Nexus AI Lab</a><p>AI Sales Agents and automation for companies that receive a high volume of leads. Based in Morocco, working with clients worldwide.</p></div>
+    <div><h3>Services</h3><ul><li><a href="/services.html#sales-agent">AI Sales Agent</a></li><li><a href="/services.html#assistant">WhatsApp &amp; Website Assistant</a></li><li><a href="/services.html#automation">CRM &amp; Workflow Automation</a></li><li><a href="/services.html#custom">Custom AI Projects</a></li></ul></div>
+    <div><h3>Company</h3><ul><li><a href="/about.html">About</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/contact.html">Free audit</a></li></ul></div>
+    <div><h3>Get in touch</h3><ul><li><a href="mailto:contact@nexusai-lab.com">contact@nexusai-lab.com</a></li><li><a href="https://www.linkedin.com/in/tajjiou-housni-487638452/" rel="noopener" target="_blank">LinkedIn</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Service</a></li></ul></div>
+  </div>
+  <div class="bar"><span>© <span id="y">2026</span> Nexus AI Lab. All rights reserved.</span><span>English · Français · العربية · Nederlands · Deutsch</span></div>
+</div></footer>
+<script src="/site.js" defer></script>
 </body>
 </html>
