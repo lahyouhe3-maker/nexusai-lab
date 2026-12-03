@@ -12,3 +12,5 @@
   if('IntersectionObserver' in window&&!reduce){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});els.forEach(function(e){io.observe(e);});}
   else{els.forEach(function(e){e.classList.add('in');});}
 })();
+/* GoatCounter: privacy-friendly visitor stats, no cookies */
+(function(){if(location.hostname!=="nexusai-lab.com")return;var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://nexusailab.goatcounter.com/count");document.head.appendChild(s);})();
