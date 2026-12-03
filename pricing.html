@@ -68,6 +68,7 @@
   <div class="grid">
     <div class="panel"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18M12 3l9 5H3z"/></svg></div><h3>Bank transfer</h3><p>International bank transfer (SWIFT or SEPA). Bank details are printed on your invoice.</p></div>
     <div class="panel"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 10h18M7 15h4"/></svg></div><h3>Card payment</h3><p>Pay online by credit or debit card (Visa, Mastercard, American Express) through a secure payment link included with your invoice.</p></div>
+    <div class="panel"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM8 8h8M12 8v9M9 12h6"/></svg></div><h3>USDT (crypto)</h3><p>Pay in USDT on the <strong>TRON (TRC20)</strong> network only, to this address:</p><p style="margin-top:10px"><code id="usdt" style="word-break:break-all;font-size:14px">TKzhnP3FVsEBhgVYN7Tkz3fint25PnGkLH</code></p><p style="margin-top:10px"><button class="btn c" type="button" id="copy-usdt" style="min-height:40px;padding:0 14px;font-size:14px">Copy address</button></p><p style="margin-top:10px;font-size:14px">Send only USDT on TRC20. Payments sent on another network or in another token cannot be recovered. Email us the transaction ID after paying.</p></div>
     <div class="panel"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg></div><h3>Official invoice</h3><p>Every payment comes with an invoice showing the scope, price and payment terms agreed in your proposal.</p></div>
   </div>
   <p style="margin-top:20px"><a class="more" href="/contact.html">Questions about payment? Contact us →</a></p>
@@ -75,7 +76,7 @@
 
 <section class="band" id="faq"><div class="wrap" style="max-width:900px">
   <div class="head"><h2>Pricing questions</h2></div>
-  <details><summary>How can I pay?</summary><p>By international bank transfer, or online by credit or debit card through a secure payment link sent with your invoice. You receive the invoice after approving your written proposal.</p></details>
+  <details><summary>How can I pay?</summary><p>By international bank transfer, online by credit or debit card through a secure payment link sent with your invoice, or in USDT on the TRON (TRC20) network. You receive the invoice after approving your written proposal.</p></details>
   <details><summary>What is not included in the price?</summary><p>Your own software subscriptions, such as n8n, the AI model, WhatsApp Business API or your CRM. We help you choose the right plans and keep these costs low.</p></details>
   <details><summary>Why "from"?</summary><p>The package price covers the scope described. If you need extra lead sources, languages or integrations, we quote them clearly in the proposal before any work starts.</p></details>
   <details><summary>Is there a monthly fee?</summary><p>No monthly fee is required. After the included support period, you can choose an optional maintenance plan for monitoring and improvements.</p></details>
@@ -99,5 +100,6 @@
   <div class="bar"><span>© <span id="y">2026</span> Nexus AI Lab. All rights reserved.</span><span>English · Français · العربية · Nederlands · Deutsch</span></div>
 </div></footer>
 <script src="/site.js" defer></script>
+<script>(function(){var b=document.getElementById("copy-usdt");if(!b)return;b.addEventListener("click",function(){var a=document.getElementById("usdt").textContent;(navigator.clipboard?navigator.clipboard.writeText(a):Promise.reject()).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy address"},2000)}).catch(function(){var r=document.createRange();r.selectNodeContents(document.getElementById("usdt"));var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
 </body>
 </html>
